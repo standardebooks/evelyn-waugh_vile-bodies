@@ -31,9 +31,9 @@
 		<dc:title id="title">Vile Bodies</dc:title>
 		<meta property="file-as" refines="#title">Vile Bodies</meta>
 		<dc:subject id="subject-1">London (England)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Nineteen twenties--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008106611</meta>
+		<dc:subject id="subject-2">Nineteen twenties--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2010103755</meta>
 		<meta property="schema:genre">Fiction</meta>
